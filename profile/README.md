@@ -15,6 +15,9 @@ NaNDA publishes free, citable measures of the physical, economic, demographic, a
 | --- | --- |
 | Download a dataset | The [NaNDA series at ICPSR](https://www.icpsr.umich.edu/web/ICPSR/series/1920). Datasets are not stored on GitHub. |
 | Browse datasets by topic | The [data catalog on the NaNDA website](https://nanda.isr.umich.edu/data/) |
+| See every published dataset in one table, with authors, years, geographies, and citations | The [NaNDA dataset inventory](https://the-national-neighborhood-data-archive.github.io/usage-metrics/inventory.html) |
+| Find which datasets include a variable | The [NaNDA variable search](https://the-national-neighborhood-data-archive.github.io/usage-metrics/variables.html) |
+| See how often each dataset is downloaded and cited | The [NaNDA usage dashboard](https://the-national-neighborhood-data-archive.github.io/usage-metrics/) |
 | See the code behind the datasets | The [repositories](#repositories) listed below |
 | Ask a question | [Contact NaNDA](#contact-nanda), below |
 
@@ -24,7 +27,7 @@ NaNDA publishes free, citable measures of the physical, economic, demographic, a
 | --- | --- | --- |
 | [data-curation-templates](https://github.com/The-National-Neighborhood-Data-Archive/data-curation-templates) | The Stata templates behind every NaNDA dataset, covering the three curation stages: validate, turnover, and publish. Set up as a template repository, so you can generate your own copy without forking. MIT license. | run a data archive or research lab and want a tested curation workflow |
 | [NETS-Data-Curation](https://github.com/The-National-Neighborhood-Data-Archive/NETS-Data-Curation) | Stata template for building neighborhood-level business counts from the National Establishment Time Series (NETS) database, by industry category, for 2010 and 2020 census tracts and ZCTAs. Requires your own licensed NETS data. MIT license. | hold a NETS license and want to build business-count measures the way NaNDA does |
-| [usage-metrics](https://github.com/The-National-Neighborhood-Data-Archive/usage-metrics) | Monthly automated collection of downloads and citations for every NaNDA dataset from ICPSR and openICPSR, with a published dashboard. Python, MIT license. | want to see how NaNDA data are being used, or track usage for your own ICPSR series |
+| [usage-metrics](https://github.com/The-National-Neighborhood-Data-Archive/usage-metrics) | Monthly automated collection of downloads and citations for every NaNDA dataset from ICPSR and openICPSR. Also builds the public usage dashboard, dataset inventory, and variable search linked above. Python, MIT license. | want to see how NaNDA data are being used, or track usage for your own ICPSR series |
 | [2022-tract-crosswalk](https://github.com/The-National-Neighborhood-Data-Archive/2022-tract-crosswalk) | A crosswalk for Connecticut's 2022 shift from eight counties to nine planning regions, forked from the [CT Data Collaborative](https://github.com/CT-Data-Collaborative/2022-tract-crosswalk). | link NaNDA Tract20 datasets to post-2022 Connecticut data |
 | [essential-workers](https://github.com/The-National-Neighborhood-Data-Archive/essential-workers) | Archived. R code for an analysis built on the NaNDA Essential Workers dataset, kept as a worked example of the data in use. | want to see NaNDA data applied in a complete analysis |
 
