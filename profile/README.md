@@ -39,7 +39,7 @@ Every NaNDA dataset has its own DOI and recommended citation, listed on its ICPS
 
 ## Contact NaNDA
 
-- Email: [nanda-admin@umich.edu](mailto:nanda-admin@umich.edu)
+- Email: [nanda-admin@umich.edu](mailto:nandahelp@umich.edu)
 - Monthly office hours on Zoom: dates and sign-up on the [NaNDA contact page](https://nanda.isr.umich.edu/contact-us/)
 - Answers to common questions: [NaNDA FAQ](https://nanda.isr.umich.edu/faqs/)
 - Follow NaNDA on [LinkedIn](https://www.linkedin.com/company/um-nanda/), [Bluesky](https://bsky.app/profile/umnanda.bsky.social), [Instagram](https://www.instagram.com/um_nanda/), and [Threads](https://www.threads.com/@um_nanda)
