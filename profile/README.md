@@ -13,11 +13,12 @@ NaNDA publishes free, citable measures of the physical, economic, demographic, a
 
 | If you want to... | Go to |
 | --- | --- |
-| Download a dataset | The [NaNDA series at ICPSR](https://www.icpsr.umich.edu/web/ICPSR/series/1920). Datasets are not stored on GitHub. |
+| Download a dataset | The [NaNDA series at ICPSR](https://www.icpsr.umich.edu/sites/icpsr/view/collections/1920). Datasets are not stored on GitHub. |
 | Browse datasets by topic | The [data catalog on the NaNDA website](https://nanda.isr.umich.edu/data/) |
 | See every published dataset in one table, with authors, years, geographies, and citations | The [NaNDA dataset inventory](https://the-national-neighborhood-data-archive.github.io/usage-metrics/inventory.html) |
 | Find which datasets include a variable | The [NaNDA variable search](https://the-national-neighborhood-data-archive.github.io/usage-metrics/variables.html) |
 | See how often each dataset is downloaded and cited | The [NaNDA usage dashboard](https://the-national-neighborhood-data-archive.github.io/usage-metrics/) |
+| Learn to find NaNDA data and link it to your own study data | The [GSA 2026 NaNDA workshop materials](#workshop-materials), below |
 | See the code behind the datasets | The [repositories](#repositories) listed below |
 | Ask a question | [Contact NaNDA](#contact-nanda), below |
 
@@ -32,6 +33,15 @@ NaNDA publishes free, citable measures of the physical, economic, demographic, a
 | [essential-workers](https://github.com/The-National-Neighborhood-Data-Archive/essential-workers) | Archived. R code for an analysis built on the NaNDA Essential Workers dataset, kept as a worked example of the data in use. | want to see NaNDA data applied in a complete analysis |
 
 Internal tooling and documentation conventions live in private repositories.
+
+## Workshop materials
+
+Materials from "Using Neighborhood Data in Aging Research," a NaNDA workshop in the Gerontological Society of America (GSA) 2026 Online Workshop Series, presented October 7, 2026.
+
+| Repository | What it is | Website |
+| --- | --- | --- |
+| [GSA_Neighborhood-Data-in-Aging-Research_2026](https://github.com/The-National-Neighborhood-Data-Archive/GSA_Neighborhood-Data-in-Aging-Research_2026) | Workshop agenda, slides (as accessible web pages, PowerPoint, and PDF), and the beginner breakout handout. | [Workshop slides and agenda](https://the-national-neighborhood-data-archive.github.io/GSA_Neighborhood-Data-in-Aging-Research_2026/) |
+| [GSA_Intermediate_2026](https://github.com/The-National-Neighborhood-Data-Archive/GSA_Intermediate_2026) | Intermediate breakout, "Linking NaNDA With Your Data": a worked notebook in R, Stata, and Python that links NaNDA measures to a synthetic study dataset by ZCTA or census tract. MIT license. | [Linking NaNDA With Your Data notebook](https://the-national-neighborhood-data-archive.github.io/GSA_Intermediate_2026/) |
 
 ## Citing NaNDA data
 
